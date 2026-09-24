@@ -80,7 +80,7 @@ export const MARKET_OVERVIEW_WIDGET_CONFIG = {
             title: 'Services',
             symbols: [
                 { s: 'NASDAQ:AMZN', d: 'Amazon' },
-                { s: 'IDX:BBCA', d: 'Bank Central Asia' },
+                { s: 'NYSE:MCD', d: 'McDonald Corporation' },
                 { s: 'NYSE:T', d: 'At&t Inc' },
                 { s: 'NASDAQ:WEN', d: 'Wendy' },
                 { s: 'NYSE:V', d: 'Visa' },
@@ -152,7 +152,7 @@ export const MARKET_DATA_WIDGET_CONFIG = {
                 { name: 'NASDAQ:AAPL', displayName: 'Apple' },
                 { name: 'NASDAQ:GOOGL', displayName: 'Alphabet' },
                 { name: 'NASDAQ:MSFT', displayName: 'Microsoft' },
-                { name: 'NASDAQ:FB', displayName: 'Meta Platforms' },
+                { name: 'NASDAQ:NVDA', displayName: 'Nvidia Corp' },
                 { name: 'NYSE:ORCL', displayName: 'Oracle Corp' },
                 { name: 'NASDAQ:INTC', displayName: 'Intel Corp' },
             ],
@@ -161,7 +161,7 @@ export const MARKET_DATA_WIDGET_CONFIG = {
             name: 'Services',
             symbols: [
                 { name: 'NASDAQ:AMZN', displayName: 'Amazon' },
-                { name: 'NYSE:BABA', displayName: 'Alibaba Group Hldg Ltd' },
+                { name: 'NYSE:MCD', displayName: 'McDonald Corporation' },
                 { name: 'NYSE:T', displayName: 'At&t Inc' },
                 { name: 'NYSE:WMT', displayName: 'Walmart' },
                 { name: 'NYSE:V', displayName: 'Visa' },

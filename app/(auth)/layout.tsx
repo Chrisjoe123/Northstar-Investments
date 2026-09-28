@@ -33,7 +33,7 @@ const layout = ({children}: {children : React.ReactNode}) => {
                 </div>
             </div>
             <div className="flex-1 relative mt-4 lg:mt-8 w-full min-h-0">
-                <Image src="https://i.insider.com/65f349e9857f90b71522b47e?width=640&format=jpeg" alt='Dashboard Preview' fill className="object-contain hidden lg:block rounded-xl border-6 border-gray-800 shadow-2xl" />
+                <Image src="https://t4.ftcdn.net/jpg/02/99/97/81/360_F_299978128_VrSxbrMdiTHh4Zx51SGnpMtI24SZs8MD.jpg" alt='Dashboard Preview' fill className="object-contain hidden lg:block rounded-xl border-6 border-gray-800 shadow-2xl" />
             </div>
         </section>
     </main>

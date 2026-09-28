@@ -55,35 +55,34 @@ export const MARKET_OVERVIEW_WIDGET_CONFIG = {
     symbolActiveColor: 'rgba(15, 237, 190, 0.05)', // highlight color for active symbol
     tabs: [
         {
-            title: 'Financial',
-            symbols: [
-                { s: 'NYSE:JPM', d: 'JPMorgan Chase' },
-                { s: 'NYSE:WFC', d: 'Wells Fargo Co New' },
-                { s: 'NYSE:BAC', d: 'Bank Amer Corp' },
-                { s: 'NYSE:HSBC', d: 'Hsbc Hldgs Plc' },
-                { s: 'NYSE:C', d: 'Citigroup Inc' },
-                { s: 'NYSE:MA', d: 'Mastercard Incorporated' },
-            ],
-        },
-        {
             title: 'Technology',
             symbols: [
-                { s: 'NASDAQ:AAPL', d: 'Apple' },
-                { s: 'NASDAQ:GOOGL', d: 'Alphabet' },
-                { s: 'NASDAQ:MSFT', d: 'Microsoft' },
-                { s: 'NASDAQ:INTC', d: 'Intel Corp' },
-                { s: 'NYSE:ORCL', d: 'Oracle Corp' },
                 { s: 'NASDAQ:NVDA', d: 'Nvidia Corp' },
+                { s: 'NASDAQ:INTC', d: 'Intel Corp' },
+                { s: 'NASDAQ:AMD', d: 'Advanced Micro Devices' },
+                { s: 'NASDAQ:AAPL', d: 'Apple' },
+                { s: 'NASDAQ:MRVL', d: 'Marvell Technology' },
+                { s: 'NASDAQ:GOOGL', d: 'Alphabet' },
             ],
         },
         {
-            title: 'Services',
+            title: 'Industrial',
             symbols: [
+                { s: 'NYSE:LMT', d: 'Lockheed Martin' },
+                { s: 'NYSE:CAT', d: 'Caterpillar' },
+                { s: 'NYSE:GE', d: 'GE Aerospace' },
+                { s: 'NYSE:RTX', d: 'RTX Corp' },
+                { s: 'NYSE:BA', d: 'Boeing' },
+            ],
+        },
+        {
+            title: 'Consumer',
+            symbols: [
+                { s: 'NYSE:MCD', d: 'McDonalds' },
                 { s: 'NASDAQ:AMZN', d: 'Amazon' },
-                { s: 'NYSE:MCD', d: 'McDonald Corporation' },
-                { s: 'NYSE:T', d: 'At&t Inc' },
-                { s: 'NASDAQ:WEN', d: 'Wendy' },
+                { s: 'NASDAQ:BYND', d: 'Beyond Meat' },
                 { s: 'NYSE:V', d: 'Visa' },
+                { s: 'NASDAQ:PEP', d: 'PepsiCo' },
             ],
         },
     ],
@@ -136,35 +135,34 @@ export const MARKET_DATA_WIDGET_CONFIG = {
     backgroundColor: '#0F0F0F',
     symbolsGroups: [
         {
-            name: 'Financial',
-            symbols: [
-                { name: 'NYSE:JPM', displayName: 'JPMorgan Chase' },
-                { name: 'NYSE:WFC', displayName: 'Wells Fargo Co New' },
-                { name: 'NYSE:BAC', displayName: 'Bank Amer Corp' },
-                { name: 'NYSE:HSBC', displayName: 'Hsbc Hldgs Plc' },
-                { name: 'NYSE:C', displayName: 'Citigroup Inc' },
-                { name: 'NYSE:MA', displayName: 'Mastercard Incorporated' },
-            ],
-        },
-        {
             name: 'Technology',
             symbols: [
-                { name: 'NASDAQ:AAPL', displayName: 'Apple' },
-                { name: 'NASDAQ:GOOGL', displayName: 'Alphabet' },
-                { name: 'NASDAQ:MSFT', displayName: 'Microsoft' },
                 { name: 'NASDAQ:NVDA', displayName: 'Nvidia Corp' },
-                { name: 'NYSE:ORCL', displayName: 'Oracle Corp' },
                 { name: 'NASDAQ:INTC', displayName: 'Intel Corp' },
+                { name: 'NASDAQ:AMD', displayName: 'Advanced Micro Devices' },
+                { name: 'NASDAQ:AAPL', displayName: 'Apple' },
+                { name: 'NASDAQ:MRVL', displayName: 'Marvell Technology' },
+                { name: 'NASDAQ:GOOGL', displayName: 'Alphabet' },
             ],
         },
         {
-            name: 'Services',
+            name: 'Defense',
             symbols: [
+                { name: 'NYSE:LMT', displayName: 'Lockheed Martin' },
+                { name: 'NYSE:NOC', displayName: 'Northrop Grumman' },
+                { name: 'NYSE:GD', displayName: 'General Dynamics' },
+                { name: 'NASDAQ:AVAV', displayName: 'AeroVironment' },
+                { name: 'NYSE:RTX', displayName: 'RTX Corp' },
+            ],
+        },
+        {
+            name: 'Consumer',
+            symbols: [
+                { name: 'NYSE:MCD', displayName: 'McDonalds' },
                 { name: 'NASDAQ:AMZN', displayName: 'Amazon' },
-                { name: 'NYSE:MCD', displayName: 'McDonald Corporation' },
-                { name: 'NYSE:T', displayName: 'At&t Inc' },
-                { name: 'NYSE:WMT', displayName: 'Walmart' },
+                { name: 'NASDAQ:BYND', displayName: 'Beyond Meat' },
                 { name: 'NYSE:V', displayName: 'Visa' },
+                { name: 'NYSE:MA', displayName: 'Mastercard' },
             ],
         },
     ],

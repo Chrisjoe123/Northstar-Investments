@@ -15,7 +15,7 @@ if(!cached){
     cached = global.mongooseCache = {conn:null,promise:null};
 }
 
-export const connectToDatabase = async () => {
+export const connectToDatabases = async () => {
     if(!MONGODB_URI) throw new Error('MONGODB_URI must be set within .env');
 
     if(cached.conn) return cached.conn;
